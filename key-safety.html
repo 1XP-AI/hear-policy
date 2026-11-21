@@ -37,11 +37,14 @@
 <li><strong>키는 개발자에게 오지 않습니다</strong> — 앱에는 Firebase 오류 보고·사용 통계가 들어 있지만(개인정보 처리방침 참조) 그 어디에도 키·오디오·자막은 실리지 않습니다. 광고 SDK 는 없습니다.</li>
 <li><strong>직접 확인</strong> — 네트워크 프록시(Charles, Proxyman, mitmproxy 등)를 기기에 물리고 통역을 켜 보세요. iOS 에서는 프록시 인증서를 신뢰시키면 요청 내용까지 보이고, 키(<code>AIza…</code>)가 포함된 요청은 <code>generativelanguage.googleapis.com</code> 으로 가는 것뿐입니다. Android 정식 빌드는 사용자가 설치한 인증서를 신뢰하지 않아 내용은 열리지 않지만(그때는 연결이 실패합니다), 앱이 어느 호스트에 접속하는지는 그대로 보입니다.</li>
 </ul>
+<h2>API 키 발급과 사용 요금</h2>
+<p>API 키 발급과 Gemini 사용 요금은 별개입니다. 무료 사용 가능 여부는 지역·계정·모델에 따라 다르며, 결제 설정이 필요할 수 있습니다.</p>
+<p>Google은 영국·유럽경제지역(EEA)·스위스 사용자에게 API 클라이언트를 제공하는 경우 <a href="https://aistudio.google.com/docs/terms#use-restrictions">약관에 따라 유료 서비스 사용을 요구합니다</a>.</p>
 <h2>키 안전하게 쓰기 — 3단계</h2>
 <p>우리를 믿지 않아도 안전하도록, 키 자체에 울타리를 치세요.</p>
 <ul>
 <li><strong>1. Hear 전용 키를 만드세요.</strong> Google AI Studio 에서 새 키를 만들고 다른 앱·스크립트와 공유하지 마세요. 문제가 생겨도 이 키 하나만 폐기하면 됩니다.</li>
-<li><strong>2. 결제를 연결하지 마세요(무료 등급).</strong> 무료 등급 프로젝트의 키는 남용되더라도 청구가 발생하지 않습니다. 필요하면 Google Cloud 콘솔에서 키를 <strong>Generative Language API 로만 제한</strong>하세요.</li>
+<li><strong>2. 키의 사용 범위를 제한하세요.</strong> Google Cloud 콘솔에서 키를 <strong>Generative Language API 로만 제한</strong>하세요.</li>
 <li><strong>3. 언제든 폐기하세요.</strong> Google AI Studio 에서 키를 삭제하면 그 즉시 어디서도 쓸 수 없습니다. 앱 설정의 ‘키 삭제’는 기기(및 페어링된 워치)에서 지웁니다.</li>
 </ul>
 <h2>관련 문서</h2>
@@ -62,10 +65,13 @@
 <li><strong>The key never reaches the developer</strong> — the app does carry Firebase crash reporting and usage statistics (see the privacy policy), but neither the key, audio nor transcripts are ever part of them. There are no ad SDKs.</li>
 <li><strong>Check it yourself</strong> — put a network proxy (Charles, Proxyman, mitmproxy) on the device and start interpreting. On iOS, trusting the proxy certificate shows request contents: the only requests containing your key (<code>AIza…</code>) go to <code>generativelanguage.googleapis.com</code>. Release builds on Android don&#x27;t trust user-installed certificates, so contents stay sealed (the connection fails instead), but the hosts the app connects to are still visible.</li>
 </ul>
+<h2>API keys and usage charges</h2>
+<p>Creating an API key is separate from Gemini usage charges. Free-tier availability depends on your region, account, and model, and you may need to set up billing.</p>
+<p>Google&#x27;s <a href="https://aistudio.google.com/docs/terms#use-restrictions">terms require Paid Services</a> when making API clients available to users in the UK, EEA, or Switzerland.</p>
 <h2>Using your key safely — 3 steps</h2>
 <ul>
 <li><strong>1. Make a key just for Hear</strong> in Google AI Studio and don&#x27;t share it with other apps or scripts. If anything goes wrong, revoking that one key is enough.</li>
-<li><strong>2. Don&#x27;t attach billing (free tier).</strong> A free-tier key cannot generate charges even if abused. Optionally restrict it to the Generative Language API in the Google Cloud console.</li>
+<li><strong>2. Limit what your key can access.</strong> Restrict it to the Generative Language API in the Google Cloud console.</li>
 <li><strong>3. Revoke any time.</strong> Deleting the key in Google AI Studio invalidates it everywhere at once; &quot;Delete key&quot; in the app removes it from the device (and a paired Watch).</li>
 </ul>
 <p>Related: <a href="./">Privacy Policy — iOS</a> · <a href="./android.html">Privacy Policy — Android</a> · <a href="./support.html">Support</a></p>
