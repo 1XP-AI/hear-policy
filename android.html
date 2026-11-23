@@ -26,20 +26,24 @@
 </head>
 <body>
 <h1>개인정보처리방침 — Hear (Android)</h1>
-<p><em>최종 수정일: 2026-11-11</em></p>
+<p><em>최종 수정일: 2026-11-23</em></p>
 <p>Hear(&quot;이 앱&quot;)은 실시간 음성 통역 앱입니다. 이 방침은 여러분의 데이터에 무슨 일이 일어나는지를 설명합니다. 요약하면: <strong>저희는 서버를 운영하지 않고, 익명 오류 보고·사용 통계 외에는 여러분에 대해 아무것도 수집하지 않습니다.</strong> 번역은 <strong>여러분이 직접 발급한 API 키</strong>로 Google의 Gemini API가 수행합니다.</p>
 <h2>만든 사람</h2>
 <p>이 앱은 개인 개발자가 만들었습니다. 여러분의 콘텐츠를 받는 백엔드 서버를 운영하지 않으며, 계정 시스템이 없습니다.</p>
-<h2>기기에만 저장되는 것</h2>
-<p>다음은 <strong>여러분의 기기에만</strong> 저장되며, 저희에게 전송되지 않습니다.</p>
+<h2>기기에 저장되는 정보</h2>
+<p>다음 정보는 기기의 앱 전용 저장소에 저장됩니다. 통역 메모의 Gemini 전송과 Android 백업·복원은 아래에서 설명합니다.</p>
 <ul>
 <li><strong>Google Gemini API 키</strong> — 어디로 가는지, 어떻게 확인하는지, 안전하게 쓰는 법: <a href="https://1xp-ai.github.io/hear-policy/key-safety.html">API 키는 어디로 가나요</a>. Android Keystore가 관리하는 키(기기가 지원하면 하드웨어 보호)로 암호화(AES-256/GCM)되어 앱 전용 저장소에 보관됩니다.</li>
 <li><strong>앱 설정</strong> — 통역 대상 언어, 통역 음성, 통역 컨텍스트(주제·용어 메모), 출력 경로, 캡처 모드, 화면 유지 여부. (단, 대상 언어와 캡처 모드 두 값은 사용 통계 이벤트에 붙어 전송됩니다 — 아래 &quot;오류 보고와 사용 통계&quot;.)</li>
-<li><strong>인앱 브라우저의 방문 기록·북마크</strong> — 주소창의 추천 목록을 만들기 위해 기기 내부 저장소에만 보관합니다. 페이지 내용이나 로그인 정보를 따로 수집·전송하지 않으며, 브라우저 쿠키·세션은 안드로이드 WebView가 앱 전용 영역에 관리합니다.</li>
+<li><strong>인앱 브라우저의 방문 기록·북마크</strong> — 주소창의 추천 목록을 만들기 위해 기기 내부 저장소에 보관합니다. 페이지 내용이나 로그인 정보를 따로 수집·전송하지 않으며, 브라우저 쿠키·세션은 안드로이드 WebView가 앱 전용 영역에 관리합니다.</li>
 </ul>
-<p>앱을 삭제하면 위 데이터는 함께 사라집니다.</p>
+<h2>Android 백업·복원과 삭제</h2>
+<p>Android의 백업 설정과 기기 지원 여부에 따라 <strong>앱 설정(통역 메모 포함)</strong>과 <strong>인앱 브라우저의 방문 기록·북마크</strong>가 시스템의 클라우드 백업 또는 기기 이전에 포함될 수 있습니다. 이 정보는 앱을 재설치하거나 새 기기를 설정할 때 복원될 수 있습니다. 백업은 Android와 기기의 백업 서비스가 처리하며, 저희가 보관하는 백업이 아닙니다.</p>
+<p><strong>Gemini API 키는 클라우드 백업과 기기 이전에서 제외됩니다.</strong> 복원 후에는 키를 다시 입력해야 합니다.</p>
+<p>앱을 삭제하면 해당 기기의 앱 데이터는 삭제됩니다. 다만 이미 생성된 시스템 백업이 함께 삭제된다는 뜻은 아닙니다. 백업 관리·삭제는 Android의 백업 설정에서 확인하세요.</p>
 <h2>Google(Gemini API)로 전송되는 것</h2>
 <p>통역을 위해 이 앱은 <strong>여러분이 캡처한 오디오</strong>와 그로부터 생성된 <strong>텍스트</strong>를 <strong>Google Gemini API</strong>로 전송합니다. 인증에는 <strong>여러분 자신의 API 키</strong>를 사용합니다. 이것은 여러분의 기기와 Google 사이의 직접 연결이며, 저희 서버를 거치지 않습니다.</p>
+<p>설정에 <strong>통역 메모(주제·전문용어·화자 이름 등)</strong>를 입력했다면, 통역 세션을 시작할 때 그 내용도 통역 지침의 일부로 Gemini에 직접 전송됩니다. 메모가 비어 있으면 이 추가 문맥은 전송되지 않으며, 메모를 지우면 이후 새 통역 세션에 포함되지 않습니다.</p>
 <p>오디오의 출처는 둘 중 하나입니다.</p>
 <p>1. <strong>마이크 모드</strong> — 기기 마이크로 들어오는 소리. 통역 세션이 실행 중일 때만 마이크가 열립니다.</p>
 <p>2. <strong>시스템 오디오 모드</strong> — 같은 기기의 <strong>다른 앱이 재생 중인 소리</strong>. 이 모드는 Android의 화면·오디오 공유 동의를 <strong>세션마다</strong> 받아야 시작되며, 동의는 저장되지 않아 시작할 때마다 다시 물어봅니다. 이때에도 <strong>화면 이미지는 캡처하지 않습니다</strong> — 이 앱은 화면 픽셀을 읽는 코드를 갖고 있지 않습니다. 또한 캡처 대상은 미디어·게임 재생 오디오로 한정되어 있어 <strong>통화 음성은 캡처 대상이 아닙니다.</strong></p>
@@ -61,7 +65,7 @@
 <li>오류 발생 시: 스택 트레이스, 앱 버전, 기기 모델과 Android 버전, 오류 직전의 통역 설정 (입력 방식·대상 언어).</li>
 <li>사용 통계: 통역 세션의 시작·종료·실패와 그 길이, 입력 방식(마이크/시스템 오디오/브라우저), 대상 언어, 피드백·리뷰 화면을 연 횟수. 여기에 Google Analytics 가 <strong>자동으로</strong> 붙이는 기본 정보 — 앱 열기·업데이트·화면 전환·사용 시간 같은 기본 이벤트, 기기 모델·OS 버전·앱 버전·언어 설정, 그리고 접속 IP 로 추정한 <strong>국가 단위의 대략적 위치</strong> — 가 함께 갑니다. IP 주소 자체는 저장되지 않습니다. 앱 설치마다 무작위로 생성되는 <strong>앱 인스턴스 ID</strong>가 붙습니다(앱을 삭제하면 사라집니다).</li>
 </ul>
-<p><strong>전송되지 않는 것:</strong> 오디오, 자막·번역 텍스트, 통역 컨텍스트, Gemini API 키, 이름·이메일 등 개인정보, 광고 ID, 정밀 위치(위치 권한 자체가 없습니다). 광고 목적으로 사용하지 않으며 다른 앱·사이트와 연결해 추적하지 않습니다. 보관 기간은 Google Firebase 정책을 따릅니다(오류 보고 90일, 사용 통계 2개월 — 저희가 설정한 최소값).</p>
+<p><strong>Firebase 오류 보고·사용 통계에 포함되지 않는 것:</strong> 오디오, 자막·번역 텍스트, 통역 컨텍스트, Gemini API 키, 이름·이메일 등 개인정보, 광고 ID, 정밀 위치(위치 권한 자체가 없습니다). 광고 목적으로 사용하지 않으며 다른 앱·사이트와 연결해 추적하지 않습니다. 보관 기간은 Google Firebase 정책을 따릅니다(오류 보고 90일, 사용 통계 2개월 — 저희가 설정한 최소값).</p>
 <h2>피드백 메일</h2>
 <p>설정의 &quot;피드백 보내기&quot;는 여러분의 메일 앱을 열고 앱 버전·기기 모델·Android 버전을 본문에 미리 채워 넣습니다. 보내기를 누르기 전까지는 아무것도 전송되지 않으며, 보내면 그 메일(보낸 사람 주소와 적으신 내용 포함)이 <code>developer@1xp.com</code> 으로 옵니다. 문의 처리 목적으로만 쓰고, 처리가 끝나면 보관하지 않으며, 다른 곳에 넘기지 않습니다. 삭제를 원하시면 같은 주소로 요청해 주세요.</p>
 <h2>저희가 <strong>하지 않는</strong> 것</h2>
@@ -85,7 +89,7 @@
 <ul>
 <li>설정의 &quot;키 삭제&quot;로 API 키를 언제든 지울 수 있습니다.</li>
 <li>통역 세션은 언제든 정지할 수 있으며, 진행 중 알림에서도 정지할 수 있습니다.</li>
-<li>앱을 삭제하면 기기에 저장된 모든 데이터가 삭제됩니다.</li>
+<li>앱을 삭제하면 해당 기기의 앱 데이터가 삭제됩니다. 시스템 백업·복원은 위 설명을 참고하세요.</li>
 <li>저희 서버에 보관되는 데이터가 없으므로, 저희에게 삭제를 요청할 대상 자체가 없습니다. Google로 전송된 데이터에 대해서는 여러분의 Google 계정 설정을 참고하세요.</li>
 </ul>
 <h2>변경</h2>
@@ -94,18 +98,24 @@
 <p>hello@1xp.com</p>
 <hr>
 <h1>Privacy Policy — Hear (Android)</h1>
-<p><em>Last updated: 2026-11-11</em></p>
+<p><em>Last updated: 2026-11-23</em></p>
 <p>Hear (&quot;the App&quot;) is a real-time speech interpretation app. The short version: <strong>we run no servers and collect nothing about you beyond anonymous crash reports and usage statistics.</strong> Translation is performed by Google&#x27;s Gemini API using an API key that <strong>you</strong> provide.</p>
 <h2>Who we are</h2>
 <p>The App is developed by an independent developer. We operate no backend servers that receive your content, and there is no account system.</p>
-<h2>What stays on your device</h2>
+<h2>What is stored on your device</h2>
+<p>The following information is stored in the App&#x27;s private storage on your device. Sending interpreting context notes to Gemini and Android backup and restore are described below.</p>
 <ul>
 <li>Your <strong>Google Gemini API key</strong> — where it goes and how to keep it safe: <a href="https://1xp-ai.github.io/hear-policy/key-safety.html">API key safety</a>. Encrypted with AES-256/GCM under an Android Keystore-managed (hardware-backed where supported) key held in the Android Keystore, in app-private storage.</li>
 <li>App <strong>settings</strong>: target language, voice, interpreting context notes, output route, capture mode, keep-screen-on. (Two of them — target language and capture mode — are attached to usage-statistics events; see &quot;Crash reports and usage statistics&quot;.)</li>
+<li>In-app browser <strong>browsing history and bookmarks</strong>, stored to provide address-bar suggestions. The App does not separately collect or send page content or login information; Android WebView manages browser cookies and sessions in app-private storage.</li>
 </ul>
-<p>Uninstalling the App removes all of it.</p>
+<h2>Android backup, restore, and deletion</h2>
+<p>Depending on your Android backup settings and device support, <strong>app settings (including interpreting context notes)</strong> and <strong>in-app browser history and bookmarks</strong> may be included in system cloud backups or device-to-device transfers. This information may be restored when you reinstall the App or set up a new device. Android and your device&#x27;s backup service handle these backups; we do not hold them.</p>
+<p><strong>Your Gemini API key is excluded from cloud backups and device-to-device transfers.</strong> You must enter it again after restoring the App.</p>
+<p>Uninstalling the App deletes its data from that device. It does not mean that existing system backups are also deleted. Use Android&#x27;s backup settings to manage or delete backups.</p>
 <h2>What is sent to Google (Gemini API)</h2>
 <p>To translate, the App sends the <strong>audio you capture</strong> and the resulting <strong>text</strong> to the <strong>Google Gemini API</strong>, authenticated with <strong>your own API key</strong>. This is a direct connection between your device and Google; it does not pass through us.</p>
+<p>If you enter <strong>interpreting context notes (such as the topic, terminology, or speaker names)</strong> in Settings, their contents are also sent directly to Gemini as part of the interpreting instructions when a session starts. Empty notes add no such context. Clearing the notes leaves them out of subsequent new sessions.</p>
 <p>The audio comes from one of two sources:</p>
 <p>1. <strong>Microphone mode</strong> — the device microphone, open only while a session is running.</p>
 <p>2. <strong>System audio mode</strong> — audio that <strong>another app on the same device is playing</strong>. This requires Android&#x27;s own screen-and-audio sharing consent, granted <strong>for every session</strong>; the consent cannot be cached, so Android asks again each time. Even then, <strong>no screen image is captured</strong> — the App contains no code that reads screen pixels. Capture is restricted to media and game playback, so <strong>call audio is out of scope.</strong></p>
@@ -127,7 +137,7 @@
 <li>On a crash: the stack trace, App version, device model and Android version, and the interpreting settings in effect (capture mode, target language).</li>
 <li>Usage statistics: when an interpreting session starts, ends or fails and how long it ran, the capture mode (microphone / system audio / browser), the target language, and whether the feedback or review screen was opened. Google Analytics adds its <strong>automatic</strong> basics to these: standard events such as app open, app update, screen changes and time in app; device model, OS version, App version and language setting; and a <strong>country-level approximate location</strong> inferred from the connecting IP address (the IP address itself is not stored). Everything carries a random <strong>app-instance ID</strong> generated per installation (it disappears when you uninstall).</li>
 </ul>
-<p><strong>Never sent:</strong> audio, transcripts or translations, translation context, your Gemini API key, personal information such as name or e-mail, advertising IDs, precise location (there is no location permission). Nothing is used for advertising and nothing is linked across apps or websites. Retention follows Google&#x27;s Firebase policy (crash reports 90 days, usage statistics 2 months — the minimum we can set).</p>
+<p><strong>Not included in Firebase crash reports or usage statistics:</strong> audio, transcripts or translations, translation context, your Gemini API key, personal information such as name or e-mail, advertising IDs, precise location (there is no location permission). Nothing is used for advertising and nothing is linked across apps or websites. Retention follows Google&#x27;s Firebase policy (crash reports 90 days, usage statistics 2 months — the minimum we can set).</p>
 <h2>Feedback e-mail</h2>
 <p>&quot;Send feedback&quot; in Settings opens your own mail app with the App version, device model and Android version pre-filled in the body. Nothing is sent until you press send; when you do, that message (including your sender address and whatever you wrote) arrives at <code>developer@1xp.com</code>. We use it only to handle your request, do not keep it once the request is closed, and never pass it on. Write to the same address if you want it deleted.</p>
 <h2>What we do NOT do</h2>
@@ -151,7 +161,7 @@
 <ul>
 <li>Remove your API key at any time in Settings (&quot;delete key&quot;).</li>
 <li>Stop a session at any time, from the app or from the ongoing notification.</li>
-<li>Uninstalling the App deletes everything stored on the device.</li>
+<li>Uninstalling the App deletes its data from that device; see the backup and restore section above.</li>
 <li>We hold no data on any server, so there is nothing for us to delete on request. For data sent to Google, see your own Google account settings.</li>
 </ul>
 <h2>Changes</h2>
