@@ -28,8 +28,8 @@
 </head>
 <body>
 <h1>Privacy Policy — Hear</h1>
-<p><em>Last updated: 2026-11-10</em></p>
-<p>Hear (&quot;the App&quot;) is a real-time speech interpretation app. <strong>We do not operate servers that receive your audio or transcripts.</strong> You can use Google&#x27;s Gemini API with your own key, or select a supported on-device translation experiment. Release builds use Firebase for crash reports and usage statistics. You can also choose to contact us by e-mail.</p>
+<p><em>Last updated: 2026-12-07</em></p>
+<p>Hear (&quot;the App&quot;) is a real-time speech interpretation app. <strong>We do not operate servers that receive your audio or transcripts.</strong> You can use Google&#x27;s Gemini API with your own key, or select a supported Apple translation experiment. Release builds use Firebase for crash reports and usage statistics. You can also choose to contact us by e-mail.</p>
 <h2>Who we are</h2>
 <p>The App is published by <strong>1XP Inc.</strong> (&quot;we&quot;). We do not operate any backend servers that receive your content, and we have no account system.</p>
 <h2>What stays on your device</h2>
@@ -55,6 +55,9 @@
 <p>The optional &quot;AI Brief&quot; feature sends the topic keywords you type to the same Gemini API (with Google Search grounding) using your key.</p>
 <h2>On-device translation and optional remote speech</h2>
 <p>Supported Apple speech/translation and Apple Intelligence experiments process speech and text on the device. If you choose a Gemini speech renderer with a local translation engine, translated text is sent to Google to generate speech. Choosing a local translation engine does not make an explicitly selected remote speech renderer local. Optional model downloads contact Apple or the configured model host.</p>
+<h2>Optional Apple Private Cloud Compute translation</h2>
+<p>When available and explicitly selected, the Apple PCC experiment recognizes microphone speech on your device and sends the text to translate, together with your configured terminology context, directly to Apple&#x27;s Private Cloud Compute. This path does not send microphone PCM to PCC. Apple processes PCC requests under its <a href="https://www.apple.com/legal/privacy/data/en/intelligence-engine/">Apple Intelligence privacy protections</a>. Our servers do not receive this content. PCC requires internet access and is subject to Apple&#x27;s device eligibility and per-user usage limits. It does not silently activate when a local or Gemini engine fails. If you choose a Gemini speech renderer, the translated text is also sent to Google as described above.</p>
+<p>The small input/output meters keep only recent amplitude values in memory. Transport indicators track connection and send events; they do not create audio recordings or diagnostic transcript files.</p>
 <h2>Other network connections</h2>
 <ul>
 <li><strong>Web browsing</strong>: in browser mode, the App loads the web pages and media you navigate to, exactly like a browser. Those sites are subject to their own privacy policies.</li>
@@ -69,7 +72,7 @@
 <p>For App Store disclosure, we treat the declared data as linked to an account or device: Gemini requests use your Google API credentials, and Firebase data can be associated through installation/device identifiers. This does not mean that we receive your audio or know your name. Google may de-identify content for particular uses; its account terms and processing rules still apply.</p>
 <p><strong>Never sent:</strong> audio, transcripts or translations, translation context, your Gemini API key, personal information such as name or e-mail, the advertising identifier (IDFA), precise location (there is no location permission). Nothing is used for advertising and nothing is linked across apps or websites. Firebase processing and retention are described in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. Its <a href="https://firebase.google.com/docs/ios/app-store-data-collection">Apple disclosure guide</a> and <a href="https://support.google.com/analytics/answer/10285841">Analytics disclosure guide</a> describe SDK collection. Removing the App&#x27;s recording feature does not disable Firebase crash reports or usage statistics.</p>
 <h2>Feedback e-mail</h2>
-<p>&quot;Send feedback&quot; in Settings opens your own Mail app with the App version, device model and iOS version pre-filled in the body. Nothing is sent until you press send; when you do, that message (including your sender address and whatever you wrote) arrives at <code>developer@1xp.com</code>. We use it only to handle your request, do not keep it once the request is closed, and never pass it on. Write to the same address if you want it deleted.</p>
+<p>&quot;Send feedback&quot; in Settings opens your own Mail app with the App version, device model and iOS version pre-filled in the body. Nothing is sent until you press send; when you do, that message (including your sender address and whatever you wrote) arrives at <code>developer+hear@1xp.com</code>. We use it only to handle your request, do not keep it once the request is closed, and never pass it on. Write to the same address if you want it deleted.</p>
 <h2>What we do NOT do</h2>
 <ul>
 <li>We do <strong>not</strong> collect, store, or transmit your audio, transcripts, translation context or API key to ourselves.</li>
@@ -90,7 +93,7 @@
 <h2>Changes</h2>
 <p>We may update this policy; the &quot;Last updated&quot; date will change accordingly.</p>
 <h2>Contact</h2>
-<p>Questions: developer@1xp.com</p>
-<nav><a href="./">Privacy (iOS)</a> · <a href="./android.html">Privacy (Android)</a> · <a href="./support.html">Support</a> · <a href="./key-safety.html">API key safety</a> · developer@1xp.com</nav>
+<p>Questions: developer+hear@1xp.com</p>
+<nav><a href="./">Privacy (iOS)</a> · <a href="./android.html">Privacy (Android)</a> · <a href="./support.html">Support</a> · <a href="./key-safety.html">API key safety</a> · <a href="mailto:developer%2Bhear@1xp.com">developer+hear@1xp.com</a></nav>
 </body>
 </html>
